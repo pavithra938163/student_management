@@ -1,0 +1,12 @@
+#Add Student
+POST /students
+
+Body
+
+{
+  "name": "Rahul",
+  "email": "rahul@gmail.com",
+  "course": "Java"
+}
+#Get Students
+GET /students
